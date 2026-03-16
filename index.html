@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Score-Game</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css"
+    />
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <section>
+      <div class="container">
+        <div class="columns">
+          <div class="column is-half is-offset-one-quarter">
+            <div class="card">
+              <div class="card-image">
+                <figure class="image is-2by1">
+                  <img
+                    src="https://images.unsplash.com/photo-1512497157508-bc9505964012?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8MXYxfGVufDB8fDB8fHww"
+                    alt="Frame"
+                  />
+                </figure>
+              </div>
+              <header class="card-header">
+                <p class="card-header-title">
+                  Score Game : Works as a Score Keeper
+                </p>
+              </header>
+              <div class="card-content">
+                <div class="content">
+                  <h1 class="title is-1">
+                    <span id="displayP1">0</span> to
+                    <span id="displayP2">0</span>
+                  </h1>
+
+                  <p class="subtitle">
+                    Use the buttons below to increase score
+                  </p>
+                  <label for="selectScoreWin" class="label is-large is-inline"
+                    >Playing to</label
+                  >
+                  <div class="select is-rounded">
+                    <select name="Win Score" id="selectScoreWin">
+                      <option value="3">3</option>
+                      <option value="4">4</option>
+                      <option value="5">5</option>
+                      <option value="6">6</option>
+                      <option value="7">7</option>
+                      <option value="8">8</option>
+                      <option value="9">9</option>
+                      <option value="10">10</option>
+                      <option value="11">11</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+              <footer class="card-footer">
+                <button
+                  class="is-primary button card-footer-item is-large"
+                  id="buttonP1"
+                >
+                  +1 player One
+                </button>
+
+                <button class="is-info button card-footer-item is-large" id="buttonP2">
+                  +1 player Two
+                </button>
+
+                <button
+                  class="is-danger button card-footer-item is-large"
+                  id="buttonRst"
+                >
+                  Reset
+                </button>
+              </footer>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script src="app.js"></script>
+  </body>
+</html>
